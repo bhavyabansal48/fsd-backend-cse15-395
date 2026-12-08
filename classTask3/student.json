@@ -1,0 +1,30 @@
+{
+    
+  "name": "hello",
+  "version": "1.0.0",
+  "description": "my project",
+  "homepage": "https://github.com/bhavyabansal48/fsd-backend-cse15#readme",
+  "bugs": {
+    "url": "https://github.com/bhavyabansal48/fsd-backend-cse15/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhavyabansal48/fsd-backend-cse15.git"
+  },
+  "license": "ISC",
+  "author": "hello",
+  "type": "commonjs",
+  "main": "28-7index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "graphql": "^17.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "keywords": []
+}
+   
