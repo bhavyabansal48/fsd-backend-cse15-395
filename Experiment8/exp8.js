@@ -1,4 +1,4 @@
-use studentDB
+
 
 // 1. Insert 5 student records
 db.students.insertMany([
